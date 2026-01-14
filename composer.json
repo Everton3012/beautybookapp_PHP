@@ -11,5 +11,9 @@
             "email": "evertonbrandao137@hotmail.com"
         }
     ],
-    "require": {}
+    "require": {
+        "twig/twig": "^3.0",
+        "doctrine/dbal": "^4.4",
+        "league/route": "^6.2"
+    }
 }
