@@ -5,18 +5,19 @@ namespace App\Models;
 use Doctrine\DBAL\Connection;
 use Doctrine\DBAL\DriverManager;
 
-class ManicureModel{
+class ManicureModel
+{
 
     private Connection $connection;
     public function __construct()
     {
         $this->connection = DriverManager::getConnection([
-            "dbname"=>"beatybook",
-            "user"=>"root",
-            "password"=>"",
-            "host"=>"localhost",
-            "driver"=>"pdo_mysql",
-            "charset"=>"utf8mb4"
+            "dbname" => "beatybook",
+            "user" => "root",
+            "password" => "",
+            "host" => "localhost",
+            "driver" => "pdo_mysql",
+            "charset" => "utf8mb4"
         ]);
     }
 
